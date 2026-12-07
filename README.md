@@ -47,6 +47,31 @@ An Author Studio provides tools to manage:
 - Structured knowledge resources.
 - Character editions and seasonal assignments.
 - Preview and publication workflows.
+  
+### Custom Author Studio — Content Management and Development Cost Reduction
+
+During development, I identified a recurring operational challenge: adding and updating AI characters through Replit's development workflow required additional paid development assistance.
+
+To address this, I designed and built a dedicated Author Studio within the application.
+
+The Author Studio allows me to manage character content directly, reducing the need to use AI-assisted coding tools for routine updates.
+
+Key capabilities include:
+
+- Creating and editing AI character configurations.
+- Managing personalities, scenarios, introductory messages, and example dialogue.
+- Organizing characters by world, team, season, and edition.
+- Saving and revising character drafts.
+- Managing structured knowledge resources.
+- Previewing unreleased character content before publication.
+
+**Problem addressed:** Routine content updates were unnecessarily dependent on paid development assistance.
+
+**Solution:** Developed an author-controlled content management interface.
+
+**Outcome:** Established a repeatable content-authoring workflow that reduces reliance on AI coding assistance for routine character additions and revisions.
+
+This feature demonstrates product ownership, workflow optimization, user interface design, and cost-conscious AI-assisted application development.
 
 ### 3. Player Persona Management
 
